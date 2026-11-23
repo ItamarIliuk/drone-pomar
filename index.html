@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drone no Pomar · LABRIOT</title>
+<meta name="description" content="A drone that inspects orange orchards for greening (HLB) and counts fruit, built first in a digital twin with NVIDIA Isaac Sim, Isaac Lab and Cosmos. LABRIOT, UTFPR. Looking for a field partner.">
+<meta property="og:title" content="Drone no Pomar · LABRIOT">
+<meta property="og:description" content="A drone that looks for greening and counts oranges, plant by plant. Built in a digital twin; now looking for a partner to take it to the field.">
+<meta property="og:image" content="assets/img/voo_poster_pt.jpg">
+<link rel="icon" href="assets/img/labriot-logo-64.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/img/labriot-logo-64.png" alt=""><span lang="pt">Drone no Pomar</span><span lang="en">Orchard Drone</span></a>
+    <nav class="links">
+      <a href="#problema"><span lang="pt">O problema</span><span lang="en">The problem</span></a>
+      <a href="#feito"><span lang="pt">O que já fizemos</span><span lang="en">What we built</span></a>
+      <a href="#roteiro"><span lang="pt">Próximos passos</span><span lang="en">Next steps</span></a>
+      <a href="#parceria"><span lang="pt">Parceria</span><span lang="en">Partner with us</span></a>
+      <a href="#eventos"><span lang="pt">Eventos</span><span lang="en">Events</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-set-lang="pt" aria-pressed="true">PT</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="hero"><div class="wrap grid">
+  <div>
+    <div class="badges">
+      <span class="badge hl"><span lang="pt">Pesquisa · em busca de parceiro de campo</span><span lang="en">Research · seeking a field partner</span></span>
+      <span class="badge">LABRIOT · UTFPR</span>
+      <span class="badge">NVIDIA Isaac Sim</span>
+      <span class="badge">NVIDIA Inception program</span>
+    </div>
+    <h1><span lang="pt">Um drone que procura <span class="hl">greening</span> e conta laranjas, pé por pé</span><span lang="en">A drone that looks for <span class="hl">greening</span> and counts oranges, tree by tree</span></h1>
+    <p class="lede" lang="pt">Construímos primeiro o pomar inteiro num gêmeo digital: o talhão, o drone, as câmeras e os detectores. No simulador, o drone voa sozinho pelas entrelinhas, marca as plantas com sintoma e estima os frutos no pé. Agora queremos levar isso para um pomar de verdade.</p>
+    <p class="lede" lang="en">We first built the whole orchard as a digital twin: the block, the drone, the cameras and the detectors. In simulation, the drone flies the rows on its own, flags trees with symptoms and estimates the fruit on each tree. Now we want to take it to a real orchard.</p>
+    <div class="cta">
+      <a class="btn primary" href="#parceria"><span lang="pt">Quero ser parceiro</span><span lang="en">Become a partner</span></a>
+      <a class="btn ghost" href="#feito"><span lang="pt">Ver o que já existe</span><span lang="en">See what exists</span></a>
+    </div>
+  </div>
+  <figure class="fig">
+    <video class="voo" src="assets/video/voo_pt.mp4" data-src-pt="assets/video/voo_pt.mp4" data-src-en="assets/video/voo_en.mp4" poster="assets/img/voo_poster_pt.jpg" data-poster-pt="assets/img/voo_poster_pt.jpg" data-poster-en="assets/img/voo_poster_en.jpg" width="1280" height="720" autoplay muted loop playsinline controls preload="metadata" aria-label="Simulated flight: a quadcopter flies between two rows of orange trees; two side cameras mark fruit with orange boxes and greening symptoms in red, and a map below fills in tree by tree"></video>
+    <figcaption><span lang="pt">Voo simulado no NVIDIA Isaac Sim. À direita, as duas câmeras laterais: caixas laranja são frutos, manchas vermelhas são sintomas de greening. Embaixo, o mapa do talhão se preenche planta a planta.</span><span lang="en">Simulated flight in NVIDIA Isaac Sim. On the right, the two side cameras: orange boxes are fruit, red patches are greening symptoms. Below, the block map fills in tree by tree.</span></figcaption>
+  </figure>
+</div></div>
+
+<section id="problema"><div class="wrap">
+  <p class="eyebrow"><span lang="pt">O problema no pomar</span><span lang="en">The problem in the orchard</span></p>
+  <div class="problema">
+    <div>
+      <h2><span lang="pt">O greening não tem cura, e hoje é procurado a pé</span><span lang="en">Greening has no cure, and today it is searched for on foot</span></h2>
+      <p class="sub" lang="pt">O greening (HLB) é a doença mais grave dos citros. A planta doente não se recupera e precisa sair do pomar o quanto antes, porque o inseto que transmite a bactéria leva a doença para as vizinhas. Encontrar essas plantas exige inspeção pé por pé, feita por equipes que caminham pelas entrelinhas, várias vezes por ano.</p>
+      <p class="sub" lang="en">Greening (HLB) is the most serious citrus disease. A sick tree does not recover and has to leave the orchard as soon as possible, because the insect that carries the bacterium spreads it to the neighbours. Finding those trees takes tree-by-tree inspection by teams walking the rows, several times a year.</p>
+      <p class="sub" lang="pt">A mesma passagem pelas entrelinhas poderia servir para outra pergunta que todo produtor faz: quantos frutos há no pé, planta a planta, para estimar a safra.</p>
+      <p class="sub" lang="en">The same pass through the rows could answer another question every grower asks: how much fruit is on each tree, to estimate the harvest.</p>
+    </div>
+    <div class="card">
+      <div class="grande"><span lang="pt">47,63 %</span><span lang="en">47.63 %</span></div>
+      <p style="margin-top:10px" lang="pt">das laranjeiras do cinturão citrícola de São Paulo e do Triângulo/Sudoeste Mineiro tinham greening em 2025, segundo o levantamento do Fundecitrus.</p>
+      <p style="margin-top:10px" lang="en">of the orange trees in the citrus belt of São Paulo, Triângulo Mineiro and Southwest Minas Gerais had greening in 2025, according to the Fundecitrus survey.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="feito"><div class="wrap">
+  <p class="eyebrow"><span lang="pt">O que já fizemos</span><span lang="en">What we have built</span></p>
+  <h2><span lang="pt">O sistema inteiro, construído e medido em simulação</span><span lang="en">The whole system, built and measured in simulation</span></h2>
+  <p class="sub" lang="pt">Antes de levar um drone ao campo, montamos o pomar no computador. No gêmeo digital, cada planta tem um gabarito: sabemos quais estão doentes e quantos frutos têm. Assim dá para medir o sistema inteiro, do voo ao mapa, antes do primeiro voo real.</p>
+  <p class="sub" lang="en">Before taking a drone to the field, we built the orchard on the computer. In the digital twin every tree has ground truth: we know which ones are sick and how much fruit they carry. That lets us measure the whole system, from flight to map, before the first real flight.</p>
+  <div class="flow">
+    <div class="step"><h3><span lang="pt">Gêmeo digital do talhão</span><span lang="en">Digital twin of the block</span></h3><p lang="pt">Um talhão de laranjeiras em OpenUSD, com milhares de folhas por planta, sintomas de greening nas folhas e frutos no pé e no chão.</p><p lang="en">An orange block in OpenUSD, with thousands of leaves per tree, greening symptoms on the leaves and fruit on the tree and on the ground.</p><span class="where">NVIDIA Isaac Sim · OpenUSD</span></div>
+    <div class="step"><h3><span lang="pt">Drone simulado</span><span lang="en">Simulated drone</span></h3><p lang="pt">Um quadricóptero que aprendeu a voar por aprendizado por reforço, em 2 minutos de treino, e segue as entrelinhas com duas câmeras laterais estabilizadas.</p><p lang="en">A quadcopter that learned to fly with reinforcement learning, in 2 minutes of training, and follows the rows with two stabilised side cameras.</p><span class="where">NVIDIA Isaac Lab · PhysX</span></div>
+    <div class="step"><h3><span lang="pt">Percepção</span><span lang="en">Perception</span></h3><p lang="pt">Detectores de sintomas e de frutos treinados com fotos reais de campo, de bases públicas, e com imagens sintéticas tiradas do gêmeo. Um rastreador evita contar o mesmo fruto duas vezes.</p><p lang="en">Symptom and fruit detectors trained on real field photos from public datasets and on synthetic images from the twin. A tracker avoids counting the same fruit twice.</p><span class="where">YOLO11 · Roboflow Universe</span></div>
+    <div class="step"><h3><span lang="pt">Mapa do talhão</span><span lang="en">Block map</span></h3><p lang="pt">Cada planta vira um ponto no mapa, com a suspeita de greening e a estimativa de frutos, pronto para um sistema de informação geográfica.</p><p lang="en">Each tree becomes a point on the map, with its greening suspicion and fruit estimate, ready for a geographic information system.</p><span class="where">GeoJSON</span></div>
+  </div>
+
+  <h3 style="margin:36px 0 6px;font-size:21px"><span lang="pt">O resultado num talhão que o sistema nunca tinha visto</span><span lang="en">The result on a block the system had never seen</span></h3>
+  <p class="sub" lang="pt">36 plantas, 16 delas com greening no gabarito. O limiar de alarme e a calibração da contagem vieram de outro talhão simulado.</p>
+  <p class="sub" lang="en">36 trees, 16 of them with greening in the ground truth. The alarm threshold and the count calibration came from a different simulated block.</p>
+  <div class="stats">
+    <div class="stat"><b><span lang="pt">12 de 16</span><span lang="en">12 of 16</span></b><span lang="pt">plantas doentes marcadas pelo drone</span><span lang="en">sick trees flagged by the drone</span></div>
+    <div class="stat"><b><span lang="pt">zero</span><span lang="en">zero</span></b><span lang="pt">alarmes falsos nas 20 plantas sadias</span><span lang="en">false alarms on the 20 healthy trees</span></div>
+    <div class="stat"><b>20 %</b><span lang="pt">de erro médio na contagem de frutos por planta</span><span lang="en">average error in the fruit count per tree</span></div>
+    <div class="stat"><b><span lang="pt">77 m em 77 s</span><span lang="en">77 m in 77 s</span></b><span lang="pt">de voo autônomo pelas entrelinhas</span><span lang="en">of autonomous flight through the rows</span></div>
+  </div>
+  <div class="cards two" style="margin-top:20px">
+    <figure class="fig">
+      <img src="assets/img/mapa_final.jpg" width="1600" height="900" loading="lazy" alt="End of the simulated flight: the block map shows 36 trees, red dots for greening suspects and yellow rings for trees that are sick in the ground truth; 12 hits, 0 false alarms, 4 misses">
+      <figcaption><span lang="pt">Fim do voo. Pontos vermelhos são as suspeitas; anéis amarelos, as plantas doentes no gabarito. Ao lado de cada ponto, os frutos estimados.</span><span lang="en">End of the flight. Red dots are suspects; yellow rings are trees that are sick in the ground truth. Next to each dot, the estimated fruit.</span></figcaption>
+    </figure>
+    <figure class="fig claro">
+      <img src="assets/img/mapa_gis.jpg" width="1600" height="900" loading="lazy" alt="Two maps of two orchard blocks: on the left, greening suspects in red and trees without symptoms in green, with the drone path dashed in blue; on the right, estimated fruit per tree shown by circle size and colour">
+      <figcaption><span lang="pt">O mesmo resultado em mapa, planta a planta: suspeitas de greening e frutos estimados por talhão. Dados simulados, coordenadas fictícias.</span><span lang="en">The same result as a map, tree by tree: greening suspects and estimated fruit per block. Simulated data, fictitious coordinates.</span></figcaption>
+    </figure>
+  </div>
+
+  <h3 style="margin:36px 0 6px;font-size:21px"><span lang="pt">Do render à imagem com cara de foto</span><span lang="en">From render to photo-like images</span></h3>
+  <p class="sub" lang="pt">Com o NVIDIA Cosmos, o vídeo renderizado ganha aparência mais realista, e a doença continua no mesmo lugar. Os detectores de greening seguiram funcionando nesses quadros. É um caminho para gerar mais dados de treino a partir do gêmeo.</p>
+  <p class="sub" lang="en">With NVIDIA Cosmos, the rendered video takes on a more realistic look while the disease stays in the same place. The greening detectors kept working on those frames. It is a way to generate more training data from the twin.</p>
+  <div class="figs">
+    <figure class="fig">
+      <video src="assets/video/cosmos_lado_a_lado.mp4" poster="assets/img/cosmos_poster.jpg" width="1248" height="360" autoplay muted loop playsinline controls preload="metadata" aria-label="Side by side: the Isaac Sim render on the left and the Cosmos 3 Nano version on the right, the drone flying between orange tree rows"></video>
+      <figcaption><span lang="pt">Render do Isaac Sim (esquerda) e a versão do Cosmos 3 Nano (direita), lado a lado.</span><span lang="en">Isaac Sim render (left) and the Cosmos 3 Nano version (right), side by side.</span></figcaption>
+    </figure>
+    <figure class="fig">
+      <img src="assets/img/render_vs_cosmos.jpg" width="1248" height="720" loading="lazy" alt="Two pairs of frames: a close-up of a tree with greening symptoms marked in red and a view down the row with the drone, each as an Isaac Sim render and as a Cosmos version; the symptoms stay in the same place">
+      <figcaption><span lang="pt">Quadros do render e do Cosmos: as marcas de sintoma (vermelho) e de fruto (laranja) caem no mesmo lugar.</span><span lang="en">Render and Cosmos frames: symptom marks (red) and fruit marks (orange) land in the same place.</span></figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<section id="limites"><div class="wrap">
+  <h2><span lang="pt">A parte honesta</span><span lang="en">The honest part</span></h2>
+  <div class="notice">
+    <p lang="pt"><b>Esses números valem para a simulação.</b> O talhão de teste era novo para o sistema, mas era simulado. No campo, os números precisam ser medidos de novo.</p>
+    <p lang="en"><b>These numbers hold for the simulation.</b> The test block was new to the system, but it was simulated. In the field, the numbers have to be measured again.</p>
+    <p lang="pt"><b>Dados sintéticos sozinhos não bastaram.</b> Um detector treinado só com imagens do gêmeo quase não acerta nas fotos reais. Misturadas às fotos de campo, as imagens sintéticas mantiveram o acerto e deixaram o treino mais estável. A simulação constrói e mede o sistema; o campo ainda exige imagem real.</p>
+    <p lang="en"><b>Synthetic data alone was not enough.</b> A detector trained only on images from the twin barely works on real photos. Mixed with field photos, the synthetic images kept the accuracy and made training more stable. Simulation builds and measures the system; the field still needs real images.</p>
+    <p lang="pt"><b>Falta a imagem que nenhuma base pública tem:</b> vídeo de drone nas entrelinhas de talhões com greening confirmado pela equipe técnica. É isso que um parceiro destrava.</p>
+    <p lang="en"><b>What is missing is the image no public dataset has:</b> drone video along the rows of blocks where greening was confirmed by the technical team. That is what a partner unlocks.</p>
+  </div>
+</div></section>
+
+<section id="roteiro"><div class="wrap">
+  <p class="eyebrow"><span lang="pt">Com um parceiro</span><span lang="en">With a partner</span></p>
+  <h2><span lang="pt">Do gêmeo digital ao pomar de verdade</span><span lang="en">From the digital twin to a real orchard</span></h2>
+  <p class="sub" lang="pt">Um piloto curto, desenhado para medir no campo o que hoje medimos no simulador.</p>
+  <p class="sub" lang="en">A short pilot, designed to measure in the field what we measure in the simulator today.</p>
+  <div class="flow">
+    <div class="step"><h3><span lang="pt">Coleta em campo</span><span lang="en">Field data collection</span></h3><p lang="pt">Voos de drone nas entrelinhas de talhões com greening confirmado e de um talhão sadio de referência. A equipe técnica marca as plantas doentes e conta os frutos de uma amostra.</p><p lang="en">Drone flights along the rows of blocks with confirmed greening and of a healthy reference block. The technical team marks the sick trees and counts fruit on a sample.</p><span class="where"><span lang="pt">1 a 2 dias</span><span lang="en">1–2 days</span></span></div>
+    <div class="step"><h3><span lang="pt">Ajuste do gêmeo e dos modelos</span><span lang="en">Tune the twin and the models</span></h3><p lang="pt">O gêmeo ganha o espaçamento, a altura e as variedades reais; os detectores são retreinados com as imagens coletadas.</p><p lang="en">The twin takes on the real spacing, height and varieties; the detectors are retrained on the collected images.</p><span class="where"><span lang="pt">4 a 6 semanas</span><span lang="en">4–6 weeks</span></span></div>
+    <div class="step"><h3><span lang="pt">Medição planta a planta</span><span lang="en">Tree-by-tree measurement</span></h3><p lang="pt">Comparação com a inspeção da equipe: acertos, alarmes falsos, mapa das plantas suspeitas, contagem por planta e tempo de inspeção por hectare.</p><p lang="en">Comparison with the team's inspection: hits, false alarms, map of suspect trees, count per tree and inspection time per hectare.</p><span class="where"><span lang="pt">Relatório</span><span lang="en">Report</span></span></div>
+    <div class="step"><h3><span lang="pt">Validação num talhão novo</span><span lang="en">Validation on a new block</span></h3><p lang="pt">Um voo num talhão que o sistema não viu, para saber se o resultado se mantém antes de pensar em escala.</p><p lang="en">A flight over a block the system has not seen, to check that the result holds before thinking about scale.</p><span class="where"><span lang="pt">Próxima fase</span><span lang="en">Next phase</span></span></div>
+  </div>
+  <div class="cards two" style="margin-top:20px">
+    <div class="card">
+      <h3><span lang="pt">O que o parceiro traz</span><span lang="en">What the partner brings</span></h3>
+      <ul lang="pt"><li>acesso a um ou dois talhões;</li><li>apoio de um técnico de inspeção nos dias de campo;</li><li>informações do talhão: espaçamento, altura das plantas e variedade;</li><li>drone e piloto, se já tiver.</li></ul>
+      <ul lang="en"><li>access to one or two blocks;</li><li>support from an inspection technician on field days;</li><li>block information: spacing, tree height and variety;</li><li>a drone and pilot, if available.</li></ul>
+    </div>
+    <div class="card">
+      <h3><span lang="pt">O que o parceiro recebe</span><span lang="en">What the partner gets</span></h3>
+      <ul lang="pt"><li>os modelos ajustados aos seus talhões;</li><li>o gêmeo digital do talhão;</li><li>o relatório do piloto e o mapa planta a planta;</li><li>prioridade numa eventual fase seguinte.</li></ul>
+      <ul lang="en"><li>models tuned to its own blocks;</li><li>the digital twin of the block;</li><li>the pilot report and the tree-by-tree map;</li><li>priority in a possible next phase.</li></ul>
+      <p style="margin-top:12px" lang="pt">As imagens e os dados do parceiro são usados só no projeto, e qualquer publicação depende da autorização dele.</p>
+      <p style="margin-top:12px" lang="en">The partner's images and data are used only in the project, and any publication requires its permission.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- eventos:inicio -->
+<section id="eventos"><div class="wrap">
+  <h2><span lang="pt">Eventos</span><span lang="en">Events</span></h2>
+  <p class="sub" lang="pt">Onde este projeto é apresentado.</p><p class="sub" lang="en">Where this project is presented.</p>
+  <ul class="eventos">
+    <li class="ev proximo" id="ia-summit-pf-2026"><div class="data"><span class="d">27</span><span class="m" lang="pt">nov · 2026</span><span class="m" lang="en">Nov · 2026</span></div><div><span class="st"><span lang="pt">Próximo</span><span lang="en">Upcoming</span></span><h3><span lang="pt">IA Summit Passo Fundo</span><span lang="en">IA Summit Passo Fundo</span></h3><p class="local" lang="pt">UPF Parque, Passo Fundo (RS)</p><p class="local" lang="en">UPF Parque, Passo Fundo, Brazil</p><p class="resumo" lang="pt">A Dra. Itamar Iliuk é palestrante principal, com um workshop, um painel e a palestra da noite, que mostra os cinco projetos do LABRIOT.</p><p class="resumo" lang="en">Dr. Itamar Iliuk is a keynote speaker, with a workshop, a panel and the evening keynote, which shows all five LABRIOT projects.</p><ul class="itens"><li><span class="h">09h00</span><span lang="pt">Workshop Digital Twin Hands-on · Arena, Prédio 3</span><span lang="en">Digital Twin Hands-on workshop · Arena, Building 3</span></li><li><span class="h">16h45</span><span lang="pt">Painel “Do prompt à empresa autônoma” · Stage Valley, Prédio 1</span><span lang="en">Panel “From prompt to autonomous company” · Stage Valley, Building 1</span></li><li><span class="h">19h30</span><span lang="pt">Palestra principal “Como gêmeos digitais criam empresas mais inteligentes, rápidas e eficientes” · Stage Valley, Prédio 1</span><span lang="en">Keynote “How digital twins make companies smarter, faster and more efficient” · Stage Valley, Building 1</span></li></ul><div class="rodape"><span class="proj"><a href="https://itamariliuk.github.io/digital-twin-hands-on/">Digital Twin Hands-on</a><a href="https://itamariliuk.github.io/earth2-rs-eventos-severos/">Earth-2 RS</a><a href="https://itamariliuk.github.io/igm/">IGM</a><a href="https://itamariliuk.github.io/icu-guardbot/">ICU-GuardBot</a><a href="https://itamariliuk.github.io/drone-pomar/">Drone no Pomar</a></span><a href="https://iasummitpassofundo.com.br/programacao"><span lang="pt">Programação do Summit</span><span lang="en">Summit programme</span> ↗</a></div></div></li>
+  </ul>
+  <p class="eventos-todos"><a href="https://itamariliuk.github.io/#eventos"><span lang="pt">Todas as participações do LABRIOT →</span><span lang="en">All LABRIOT events →</span></a></p>
+</div></section>
+<!-- eventos:fim -->
+
+<section id="parceria"><div class="wrap">
+  <div class="parceria">
+    <div>
+      <p class="eyebrow"><span lang="pt">Parceria</span><span lang="en">Partner with us</span></p>
+      <h2><span lang="pt">Tem um pomar de citros, uma cooperativa ou um drone?</span><span lang="en">Do you have a citrus orchard, a cooperative or a drone?</span></h2>
+      <p lang="pt">Procuramos produtores, cooperativas, empresas de citros e de drones agrícolas para levar este sistema ao campo. O código não é público: mostramos o sistema funcionando e desenhamos o piloto junto com o parceiro.</p>
+      <p lang="en">We are looking for growers, cooperatives, citrus companies and agricultural drone companies to take this system to the field. The code is not public: we show the system working and design the pilot together with the partner.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://www.linkedin.com/in/itamar-iliuk-20040925"><span lang="pt">Fale com a Dra. Itamar no LinkedIn</span><span lang="en">Talk to Dr. Itamar on LinkedIn</span></a>
+        <a class="btn ghost" href="https://itamariliuk.github.io/"><span lang="pt">Outros projetos do LABRIOT</span><span lang="en">Other LABRIOT projects</span></a>
+      </div>
+    </div>
+    <div>
+      <ul lang="pt">
+        <li><b>Dra. Itamar Iliuk</b>, professora e pesquisadora da UTFPR Ponta Grossa e coordenadora do LABRIOT</li>
+        <li>NVIDIA Omniverse Ambassador</li>
+        <li>Apresentado como a prova do agro na palestra principal do IA Summit Passo Fundo, em 27/11/2026</li>
+      </ul>
+      <ul lang="en">
+        <li><b>Dr. Itamar Iliuk</b>, professor and researcher at UTFPR Ponta Grossa and head of LABRIOT</li>
+        <li>NVIDIA Omniverse Ambassador</li>
+        <li>Presented as the agriculture case in the keynote at IA Summit Passo Fundo, on November 27, 2026</li>
+      </ul>
+    </div>
+  </div>
+  <div class="inception" style="margin-top:20px">
+    <div class="logo-box"><img src="assets/img/labriot-logo-512.png" width="512" height="512" alt="LABRIOT logo"></div>
+    <div class="badge-box"><img src="assets/img/nvidia-inception-program-badge-rgb-for-screen.svg" width="501" height="217" alt="NVIDIA Inception Program"></div>
+    <p lang="pt">O LABRIOT, Laboratório de Robótica e IoT da UTFPR Ponta Grossa, é membro do NVIDIA Inception program. Este trabalho faz parte das atividades da Dra. Itamar Iliuk como NVIDIA Omniverse Ambassador.</p>
+    <p lang="en">LABRIOT, the Robotics and IoT Lab at UTFPR Ponta Grossa, is a member of the NVIDIA Inception program. This work is part of Dr. Itamar Iliuk's activities as an NVIDIA Omniverse Ambassador.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>© 2026 LABRIOT · UTFPR Ponta Grossa</p>
+  <p lang="pt">Pesquisa em simulação; os resultados ainda não foram medidos em campo. Treino com bases públicas de imagens do Roboflow Universe, sob as licenças de cada uma, e com imagens sintéticas geradas no NVIDIA Isaac Sim. Dado de incidência: levantamento de greening de 2025 do Fundecitrus. NVIDIA, Isaac Sim, Isaac Lab, Omniverse e Cosmos são marcas da NVIDIA. Este projeto não é endossado pela NVIDIA.</p>
+  <p lang="en">Simulation research; results have not yet been measured in the field. Trained on public image datasets from Roboflow Universe, under each one's license, and on synthetic images generated in NVIDIA Isaac Sim. Incidence figure: Fundecitrus 2025 greening survey. NVIDIA, Isaac Sim, Isaac Lab, Omniverse and Cosmos are trademarks of NVIDIA. This project is not endorsed by NVIDIA.</p>
+</div></footer>
+<script>
+// O vídeo do voo tem legendas embutidas: troca a versão junto com o idioma.
+onLang(function (l) {
+  document.querySelectorAll("video.voo").forEach(function (v) {
+    var src = v.getAttribute("data-src-" + l), pos = v.getAttribute("data-poster-" + l);
+    if (v.getAttribute("src") === src) return;
+    v.poster = pos; v.src = src; v.load();
+    var p = v.play(); if (p && p.catch) p.catch(function () {});
+  });
+});
+</script>
+</body>
+</html>
